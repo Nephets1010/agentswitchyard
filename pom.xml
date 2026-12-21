@@ -78,7 +78,7 @@
     <!-- ★ P1 适配层才引入（ADR-0002）：仅保留版本 property，pom 中不得出现对应依赖 -->
     <langgraph4j.version>1.8.14</langgraph4j.version>
     <picocli.version>4.7.6</picocli.version>
-    <wiremock.version>3.13.2</wiremock.version>
+    <wiremock.version>3.13.3</wiremock.version>
     <assertj.version>3.27.3</assertj.version>
     <json-schema-validator.version>1.5.6</json-schema-validator.version>
     <testcontainers.version>1.21.3</testcontainers.version>
